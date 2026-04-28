@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000000;
+    min-width: 1200px;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #959494;
+}
+
+.hero {
+    background-image: url('immagine/logo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+
+
+
+}
+
+.hero h1 {
+    font-size: 48px;
+    position: relative;
+    top: 200px;
+    
+}
+.hero .btn {
+    top: 100px;
+    margin-right: 2%;
+
+}
+.btn{
+     position: relative;
+     top: 10px;
+     
+       
+}
+
+.container {
+    padding: 40px;
+    background-color: #fcc06b;
+}
+
+.courses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+
+}
+
+.course {
+    background: rgb(247, 241, 241);
+    padding: 20px;
+    flex: 1 1 250px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.course h3 {
+    margin-top: 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.btn:hover {
+    background:#3c3c3c;
+   
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+.gallery {
+  display: flex;
+  justify-content: center;   /* centra le immagini */
+  gap: 40px;                 /* spazio tra le immagini */
+  margin-top: 30px;
+}
+
+.gallery img {
+  max-width: 30%;              /* dimensione immagini */
+  height: auto;
+  border-radius: 10px;
+
+}
+.social{
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.contact-info {
+    color: #000000;
+}
+.container h2,
+.container h4,
+.container h3{
+    color: #000000;
+}
+.foto {
+  display: flex;
+  justify-content: center;   /* centra le immagini */
+  gap: 40px;                 /* spazio tra le immagini */
+  margin-top: 30px;
+}
+
+.foto img {
+  max-width: 30%;              /* dimensione immagini */
+  height: auto;
+  border-radius: 10px;
+}
